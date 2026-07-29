@@ -1,18 +1,16 @@
-<p align="center">
-  <img src="assets/banner/profile-banner.svg" alt="Ammar Hussein - AI Engineer, Flutter Developer, Product Builder" width="100%">
-</p>
+# Ammar Hussein
 
-# Hi, I'm Ammar Hussein
+AI Engineer, Flutter Developer, and Product Builder from Iraq.
 
-Artificial Intelligence Engineer, Flutter Developer, and Product Builder from Iraq.
+![Ammar Hussein - AI Engineer, Flutter Developer, Product Builder](assets/banner/profile-banner.svg)
 
 I design and build production-grade mobile applications, cloud backends, intelligent systems, and real-world digital products.
 
-Currently building Halaqi | حلاقي, a barber booking and salon operations platform.
+Currently building **Halaqi | حلاقي**, a barber booking and salon operations platform.
 
 ## Professional Summary
 
-I work across mobile development, backend services, Firebase, cloud infrastructure, product architecture, analytics, AI, computer vision, and IoT. My strongest current proof of work is Halaqi: a real mobile product with customer, barber, admin, backend, analytics, monitoring, and release workflows.
+I work across mobile development, backend services, Firebase, cloud infrastructure, product architecture, analytics, AI, computer vision, and IoT. My strongest current proof of work is Halaqi: a real mobile product with customer and barber apps, a separately maintained Flutter Web administration dashboard, backend automation, analytics, monitoring, and release workflows.
 
 ## Current Focus
 
@@ -38,7 +36,7 @@ What the project demonstrates:
 
 - Customer and barber mobile experiences.
 - Flutter application architecture.
-- Web administration dashboard.
+- Separately maintained Flutter Web administration dashboard.
 - Firebase Authentication.
 - Cloud Firestore.
 - Firebase Storage.
@@ -103,4 +101,3 @@ Currently learning and exploring:
 [GitHub](https://github.com/ammareerr201-alt) · [Halaqi Website](https://halaqi-links.web.app) · [Halaqi App Store](https://apps.apple.com/ch/app/halaqi-%D8%AD%D9%84%D8%A7%D9%82%D9%8A/id6773111286)
 
 LinkedIn and professional email are intentionally omitted until verified and approved for publication.
-

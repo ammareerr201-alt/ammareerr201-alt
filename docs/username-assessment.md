@@ -31,9 +31,7 @@ Candidates already taken:
 
 Do not change the username automatically.
 
-Local inspection found one accessible GitHub remote using the current username:
-
-- `https://github.com/ammareerr201-alt/halaqi-app.git`
+Local inspection found that production repository access and deployment integrations may depend on the current GitHub username. Keep those references private and review them manually before any rename.
 
 Local search did not find the current username in app source, Firebase config, Codemagic config, OAuth callback text, or deployment scripts, except in draft portfolio Markdown. That lowers risk, but it does not prove all production integrations are safe.
 
@@ -52,13 +50,7 @@ Before renaming, manually check:
 1. Open https://github.com/settings/admin.
 2. Change username from `ammareerr201-alt` to the approved new username.
 3. Immediately create or rename the profile repository to match the new username.
-4. Update local remotes:
-
-```bash
-git remote set-url halaqi-app https://github.com/<new-username>/halaqi-app.git
-```
-
+4. Update local remotes on every development machine.
 5. Update README links in the profile repo and case-study repo.
 6. Confirm GitHub redirects still work from old URLs.
 7. Run builds or deployment checks that depend on GitHub-hosted source.
-
