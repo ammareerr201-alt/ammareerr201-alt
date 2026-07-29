@@ -30,7 +30,7 @@ Halaqi is a production-grade barber booking and salon operations platform for th
 
 Verified public links:
 
-[Website](https://halaqi-links.web.app) · [App Store](https://apps.apple.com/ch/app/halaqi-%D8%AD%D9%84%D8%A7%D9%82%D9%8A/id6773111286) · [Google Play](https://play.google.com/store/apps/details?id=com.haliqni.haliqni) · [Case Study](https://github.com/ammareerr201-alt/halaqi-case-study)
+[Website](https://halaqi-links.web.app) · [App Store](https://apps.apple.com/iq/app/halaqi-%D8%AD%D9%84%D8%A7%D9%82%D9%8A/id6773111286) · [Google Play](https://play.google.com/store/apps/details?id=com.haliqni.haliqni) · [Case Study](https://github.com/ammareerr201-alt/halaqi-case-study)
 
 What the project demonstrates:
 
@@ -98,6 +98,6 @@ Currently learning and exploring:
 
 ## Contact
 
-[GitHub](https://github.com/ammareerr201-alt) · [Halaqi Website](https://halaqi-links.web.app) · [Halaqi App Store](https://apps.apple.com/ch/app/halaqi-%D8%AD%D9%84%D8%A7%D9%82%D9%8A/id6773111286)
+[GitHub](https://github.com/ammareerr201-alt) · [Halaqi Website](https://halaqi-links.web.app) · [Halaqi App Store](https://apps.apple.com/iq/app/halaqi-%D8%AD%D9%84%D8%A7%D9%82%D9%8A/id6773111286)
 
 LinkedIn and professional email are intentionally omitted until verified and approved for publication.
