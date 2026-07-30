@@ -14,4 +14,4 @@
 - [ ] No production source code is included.
 - [ ] No secrets, tokens, Firebase configuration, or signing material are included.
 - [ ] No customer, barber, admin, appointment, payment, location, or analytics data is included.
-- [ ] Screenshots, if any, use demo or fully anonymized data.
+- [ ] Public assets do not include private or placeholder material.

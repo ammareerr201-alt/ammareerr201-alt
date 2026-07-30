@@ -4,7 +4,7 @@ This repository is a public GitHub profile and portfolio repository. It does not
 
 ## Reporting
 
-Do not publish secrets, customer information, private URLs, screenshots with personal data, or vulnerability details in public issues.
+Do not publish secrets, customer information, private URLs, images with personal data, or vulnerability details in public issues.
 
 Until a dedicated security contact is published, use Ammar Hussein's GitHub profile to request a private reporting channel.
 

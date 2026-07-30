@@ -9,8 +9,8 @@ Contributions should be limited to:
 - Documentation clarity improvements.
 - Accessibility or readability suggestions.
 
-Do not submit production source code, secrets, screenshots with private data, customer information, Firebase configuration, signing material, or deployment credentials.
+Do not submit production source code, secrets, images with private data, customer information, Firebase configuration, signing material, or deployment credentials.
 
 ## Pull Requests
 
-Open small, focused pull requests with a clear explanation of the documentation change. Screenshots should use demo or fully anonymized data only.
+Open small, focused pull requests with a clear explanation of the documentation change. Keep public assets limited to approved brand or documentation material.
